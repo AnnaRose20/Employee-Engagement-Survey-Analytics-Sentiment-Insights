@@ -1,0 +1,14 @@
+primary_theme,sentiment,topic_cluster,topic_keywords,response_count,avg_engagement,avg_workload_balance,avg_manager_support
+Workload,Negative,1,"team, career, career growth, growth, workload high, workload, high, company culture",110,3.13,2.93,3.18
+Recognition,Negative,4,"engaged recognition, consistent, engaged, feel engaged, recognition consistent, recognition, feel, work efficiently",87,3.41,3.32,3.29
+Tools and Enablement,Neutral,2,"work meaningful, meaningful processes, meaningful, processes manual, processes, work, manual, work efficiently",82,3.44,3.32,3.37
+Leadership Communication,Positive,1,"team, career, career growth, growth, workload high, workload, high, company culture",76,3.44,3.17,3.47
+Leadership Communication,Positive,0,"direction, better, better tooling, need better, need, tooling, tooling enablement, enablement",74,3.46,3.35,3.39
+Leadership Communication,Neutral,3,"good collaboration, good, communication teams, collaboration, collaboration communication, teams, teams improve, improve",73,3.44,3.19,3.45
+Leadership Communication,Negative,1,"team, career, career growth, growth, workload high, workload, high, company culture",32,2.72,2.59,2.84
+Career Growth,Positive,1,"team, career, career growth, growth, workload high, workload, high, company culture",22,3.03,2.91,3.09
+Tools and Enablement,Negative,1,"team, career, career growth, growth, workload high, workload, high, company culture",16,2.79,2.44,2.44
+Wellbeing,Positive,1,"team, career, career growth, growth, workload high, workload, high, company culture",6,4.06,4.5,3.67
+General,Positive,1,"team, career, career growth, growth, workload high, workload, high, company culture",6,4.11,3.5,3.83
+Collaboration,Positive,1,"team, career, career growth, growth, workload high, workload, high, company culture",6,4.16,3.83,4.5
+Tools and Enablement,Positive,1,"team, career, career growth, growth, workload high, workload, high, company culture",5,4.09,4.4,3.6

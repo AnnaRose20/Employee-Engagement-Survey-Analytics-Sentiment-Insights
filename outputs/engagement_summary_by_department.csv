@@ -1,0 +1,9 @@
+department,responses,avg_engagement,avg_manager_support,avg_workload_balance,avg_psychological_safety,avg_belonging,avg_career_growth,avg_recognition,avg_wellbeing,avg_enablement,low_engagement_rate,low_workload_balance_rate,low_growth_rate,low_recognition_rate
+Operations,84,2.98,3.08,2.67,3.07,3.15,3.04,2.96,2.95,2.9,14.3,42.9,31.0,29.8
+Customer Success,73,3.06,3.0,3.08,3.16,3.14,3.04,3.11,2.96,2.93,16.4,32.9,37.0,24.7
+Sales,66,3.2,3.09,2.83,3.24,3.23,3.27,3.29,3.21,3.41,10.6,39.4,21.2,22.7
+Engineering,60,3.34,3.38,3.17,3.4,3.28,3.45,3.35,3.23,3.4,6.7,26.7,18.3,20.0
+IT,81,3.34,3.26,3.3,3.4,3.44,3.41,3.05,3.28,3.49,3.7,18.5,18.5,27.2
+Finance,88,3.51,3.61,3.27,3.74,3.3,3.57,3.58,3.27,3.67,0.0,25.0,12.5,12.5
+Product,73,3.54,3.47,3.25,3.64,3.53,3.71,3.52,3.26,3.79,0.0,21.9,11.0,17.8
+People & Culture,75,3.73,3.53,3.73,3.64,3.84,3.8,3.57,3.67,3.91,0.0,5.3,9.3,13.3
